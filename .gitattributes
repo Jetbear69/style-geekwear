@@ -1,0 +1,21 @@
+# Normaliza finales de línea en texto
+* text=auto eol=lf
+
+# Binarios
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.zip binary
+
+# Evita diffs ruidosos en lockfiles
+composer.lock -diff
+package-lock.json -diff
+pubspec.lock -diff

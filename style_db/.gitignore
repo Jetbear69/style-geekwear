@@ -1,0 +1,28 @@
+# ==========================================
+# Style Database
+# Repositorio de esquema, datos iniciales y documentación.
+# ==========================================
+
+# Respaldos con datos reales: nunca se versionan
+/backups/
+*.dump
+*.zip
+*.rar
+
+# Volcados locales / temporales
+*.local.sql
+*.tmp
+*.bak
+
+# Entornos y credenciales
+.env
+.env.*
+
+# IDE / Sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,73 @@
+# ───────────────────────────────────────────────────────────────
+# Style Geek Wear — repositorio público (plantilla)
+# ───────────────────────────────────────────────────────────────
+
+# Secretos y entornos (NUNCA versionar)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+**/firebase-service-account.json
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Credenciales de despliegue y artefactos privados
+/deploy/
+/style/PLAN.md
+
+# Laravel (refuerzo por si se usa la raíz como repo)
+/style/vendor/
+/style/node_modules/
+/style/public/build/
+/style/public/hot
+/style/public/storage
+/style/public/images/payments/qr-*.jpg
+/style/storage/*.key
+/style/storage/backups/
+/style/storage/logs/*.log
+/style/storage/framework/cache/*
+/style/storage/framework/sessions/*
+/style/storage/framework/views/*
+/style/storage/app/public/*
+!/style/storage/app/public/.gitignore
+/style/.phpunit.cache/
+/style/.phpunit.result.cache
+
+# Flutter / Dart
+/style_ops/.dart_tool/
+/style_ops/build/
+/style_ops/.flutter-plugins-dependencies
+/style_ops/.idea/
+/style_ops/*.iml
+/style_ops/.widget_preview/
+/style_ops/android/.gradle/
+/style_ops/android/local.properties
+/style_ops/android/app/debug/
+/style_ops/android/app/profile/
+/style_ops/android/app/release/
+/style_ops/ios/Pods/
+/style_ops/ios/.symlinks/
+/style_ops/macos/Pods/
+
+# Base de datos: solo esquema y seeders; nunca respaldos reales
+/style_db/backups/
+/style_db/*.dump
+/style_db/*.local.sql
+/style_db/*.bak
+
+# IDE / sistema operativo
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
