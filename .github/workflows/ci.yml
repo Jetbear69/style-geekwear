@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  php:
+    name: PHP · validación de sintaxis
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.4"
+          coverage: none
+
+      - name: Validar composer.json
+        working-directory: style
+        run: composer validate --no-check-publish
+
+      - name: Revisar sintaxis de todos los archivos PHP
+        run: |
+          set -e
+          find style -type f -name '*.php' \
+            -not -path '*/vendor/*' \
+            -not -path '*/node_modules/*' \
+            -not -path '*/storage/*' \
+            -print0 | while IFS= read -r -d '' file; do
+              php -l "$file" > /dev/null
+            done
+          echo "✅ Sintaxis PHP correcta"
+
+  docs:
+    name: Documentación · enlaces locales
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verificar archivos obligatorios
+        run: |
+          for file in README.md LICENSE CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md CHANGELOG.md; do
+            test -f "$file" || { echo "Falta $file"; exit 1; }
+          done
+          echo "✅ Documentación completa"

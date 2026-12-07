@@ -1,0 +1,63 @@
+name: 💡 Proponer una mejora
+description: Sugiere una funcionalidad o mejora para el proyecto.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por aportar ideas! Describe el problema antes de la solución.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Tienda
+        - Panel administrativo
+        - API / Backend
+        - App móvil (Flutter)
+        - StyleIA (asistente con IA)
+        - Documentación
+        - Despliegue / DevOps
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: ¿Qué problema resuelve?
+      description: Describe la necesidad o el dolor actual.
+      placeholder: Como administrador, quiero exportar pedidos a Excel para...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solución propuesta
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto adicional
+      description: Mockups, referencias, capturas o enlaces.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmaciones
+      options:
+        - label: Busqué issues existentes y no encontré una propuesta igual.
+          required: true

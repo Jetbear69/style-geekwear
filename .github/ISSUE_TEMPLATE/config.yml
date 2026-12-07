@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔐 Reportar una vulnerabilidad
+    url: https://github.com/Jetbear69/style-geekwear/blob/main/SECURITY.md
+    about: No publiques problemas de seguridad en issues públicos. Sigue la política de seguridad.
+  - name: 💬 Preguntas y dudas
+    url: https://github.com/Jetbear69/style-geekwear/discussions
+    about: Usa Discussions para preguntas generales, ideas y ayuda de la comunidad.

@@ -19,6 +19,13 @@
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white">
   <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white">
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3-02569B?logo=flutter&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Jetbear69/style-geekwear/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Jetbear69/style-geekwear/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/Jetbear69/style-geekwear/releases"><img alt="Release" src="https://img.shields.io/github/v/release/Jetbear69/style-geekwear?color=7c3aed"></a>
+  <a href="https://github.com/Jetbear69/style-geekwear/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Jetbear69/style-geekwear?color=yellow"></a>
+  <a href="https://github.com/Jetbear69/style-geekwear/issues"><img alt="Issues" src="https://img.shields.io/github/issues/Jetbear69/style-geekwear"></a>
   <img alt="Licencia" src="https://img.shields.io/badge/Licencia-MIT-22c55e">
 </p>
 
@@ -284,6 +291,21 @@ Las contribuciones son bienvenidas: abre un issue o un pull request.
 2. Crea una rama: `git checkout -b feature/mi-mejora`.
 3. Realiza tus cambios y ejecuta los tests.
 4. Abre un Pull Request describiendo el cambio.
+
+Lee [`CONTRIBUTING.md`](CONTRIBUTING.md) para el entorno, convenciones de commits y checklist del PR.
+
+Al participar aceptas el [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+
+### 📚 Documentación del repositorio
+
+| Documento | Contenido |
+| --- | --- |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Cómo preparar el entorno y enviar cambios |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Normas de convivencia de la comunidad |
+| [`SECURITY.md`](SECURITY.md) | Cómo reportar vulnerabilidades |
+| [`CHANGELOG.md`](CHANGELOG.md) | Historial de versiones |
+| [`style_db/docs`](style_db/docs) | Documentación de la base de datos |
+| [`LICENSE`](LICENSE) | Licencia MIT |
 
 ---
 

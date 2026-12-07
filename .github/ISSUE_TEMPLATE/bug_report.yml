@@ -1,0 +1,81 @@
+name: 🐞 Reportar un bug
+description: Reporta un error reproducible en la tienda, el panel o la app móvil.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por tomarte el tiempo de reportar un problema.
+        Antes de continuar, revisa que no exista un issue similar.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Componente afectado
+      options:
+        - Tienda (Laravel / Blade)
+        - Panel administrativo
+        - API / Backend
+        - App móvil (Flutter)
+        - Base de datos / Migraciones
+        - Despliegue / CI
+        - Documentación
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción del problema
+      description: ¿Qué ocurre y qué esperabas que ocurriera?
+      placeholder: Al aplicar el cupón STYLE10 el carrito muestra un total incorrecto...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Ir a /productos
+        2. Agregar un polo al carrito
+        3. Aplicar el cupón STYLE10
+        4. Ver el total
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamiento esperado
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Entorno
+      description: Sistema operativo, navegador, versión de PHP/Flutter, etc.
+      placeholder: Windows 11 · Chrome 131 · PHP 8.4 · Laravel 13
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs o capturas
+      description: Pega errores de consola, `storage/logs/laravel.log` o capturas.
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmaciones
+      options:
+        - label: Busqué issues existentes y no encontré uno igual.
+          required: true
+        - label: No incluí credenciales ni datos personales en este reporte.
+          required: true
